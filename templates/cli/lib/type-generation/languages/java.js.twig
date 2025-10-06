@@ -9,6 +9,9 @@ class Java extends LanguageMeta {
       case AttributeType.STRING:
       case AttributeType.EMAIL:
       case AttributeType.DATETIME:
+      case AttributeType.LINESTRING:
+      case AttributeType.POINT:
+      case AttributeType.POLYGON:
         type = "String";
         if (attribute.format === AttributeType.ENUM) {
           type = LanguageMeta.toPascalCase(attribute.key);

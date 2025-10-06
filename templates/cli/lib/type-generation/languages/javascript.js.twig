@@ -14,6 +14,9 @@ class JavaScript extends LanguageMeta {
       case AttributeType.DATETIME:
       case AttributeType.IP:
       case AttributeType.URL:
+      case AttributeType.LINESTRING:
+      case AttributeType.POINT:
+      case AttributeType.POLYGON:
         type = "string";
         if (attribute.format === AttributeType.ENUM) {
           type = LanguageMeta.toPascalCase(attribute.key);
